@@ -430,6 +430,12 @@ Xing 有 4 个能力：职位搜索、职位详情、公司资料、主页或对
 }
 ```
 
+## Updates
+
+One data API test like the ones above, every day on Telegram: [t.me/everyinfra](https://t.me/everyinfra)
+
+每天一条数据接口实测，发在 Telegram 频道：[t.me/everyinfra](https://t.me/everyinfra)
+
 <!-- company-info -->
 ## Company
 
